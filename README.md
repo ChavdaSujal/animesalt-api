@@ -5,7 +5,7 @@
 **AnimeSalt API** is the ultimate unofficial scraper for animesalt.ac. Features auto-next episode logic, direct m3u8 stream extraction, and full anime metadata.
 
 ## Base URL
-Production: `https://animesalt-api-lovat.vercel.app`
+Production: `https://animesalt-api.vercel.app`
 Local: `http://localhost:500`
 
 ## Local Development
