@@ -5,7 +5,7 @@
 **AnimeSalt API** is the ultimate unofficial scraper for animesalt.ac. Features auto-next episode logic, direct m3u8 stream extraction, and full anime metadata.
 
 ## Base URL
-Production: `https://animesalt-api.vercel.app`
+Production: [`https://animesalt-apixx.vercel.app/`
 Local: `http://localhost:500`
 
 ## Local Development
@@ -18,8 +18,8 @@ python api/main.py
 
 ### 2. Using Docker
 ```bash
-docker build -t animesalt-api .
-docker run -p 500:500 animesalt-api
+docker build -t animesalt-apixx .
+docker run -p 500:500 animesalt-apixx
 ```
 
 ## Routes
